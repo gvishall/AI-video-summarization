@@ -18,10 +18,7 @@ This project demonstrates how to build an AI-powered agent that can:
 
 # Project documentation
 ##  How to Run  
-1. Clone the repository  
-   git clone https://github.com/sarvesh138patil/AI-Agent-for-Transcribing-Summarizing-Video.git
-
-   cd ai-video-summarizer
+1. cd ai-video-summarizer
 
 2. Install the Dependencies mentioned in notes.txt
  Dependencies- ffmpeg
